@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de [Seu Nome]</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <nav>
+        <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#about">Sobre Mim</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Seção Início -->
+    <section id="home" class="section home">
+        <div class="content">
+            <h1>[Seu Nome]</h1>
+            <p>Editor e Captação de Vídeos</p>
+            <a href="#portfolio" class="btn">Veja Meu Portfólio</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Mim -->
+    <section id="about" class="section about">
+        <h2>Sobre Mim</h2>
+        <p>Olá, sou [Seu Nome], profissional com [X] anos de experiência em edição de vídeos e captação de imagens. Trabalho com a missão de transformar ideias em conteúdos visuais impactantes. Veja meu trabalho abaixo e entre em contato para futuras colaborações.</p>
+    </section>
+
+    <!-- Seção Portfólio -->
+    <section id="portfolio" class="section portfolio">
+        <h2>Portfólio</h2>
+        <div class="portfolio-gallery">
+            <div class="portfolio-item">
+                <img src="exemplo1.jpg" alt="Projeto 1">
+                <p>Projeto 1</p>
+            </div>
+            <div class="portfolio-item">
+                <img src="exemplo2.jpg" alt="Projeto 2">
+                <p>Projeto 2</p>
+            </div>
+            <div class="portfolio-item">
+                <img src="exemplo3.jpg" alt="Projeto 3">
+                <p>Projeto 3</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contact" class="section contact">
+        <h2>Contato</h2>
+        <form id="contactForm">
+            <input type="text" id="name" name="name" placeholder="Nome" required>
+            <input type="text" id="subject" name="subject" placeholder="Assunto" required>
+            <textarea id="message" name="message" placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 [Seu Nome] - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
